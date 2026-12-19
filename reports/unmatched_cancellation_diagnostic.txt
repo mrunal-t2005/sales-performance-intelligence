@@ -1,0 +1,23 @@
+UNMATCHED CANCELLATION DIAGNOSTIC REPORT
+=================================================================
+Total reconciliation lines: 8,506
+Lines with unmatched quantity: 1,421
+
+DIAGNOSTIC CLASSIFICATION
+-----------------------------------------------------------------
+                         Cancellation_Lines  Unmatched_Quantity  Unmatched_Value
+Diagnostic_Category
+no_matching_sale_found                  692             15797.0         16006.66
+future_sale_only                        361              1770.0          6052.66
+possible_price_mismatch                 286              3103.0          5836.23
+earlier_sales_exist                      82               600.0          1511.03
+
+CATEGORY DEFINITIONS
+-----------------------------------------------------------------
+earlier_sales_exist: Same customer, product and price have a recorded sale on or before the cancellation date.
+future_sale_only: No earlier same-price sale exists, but a same-price sale appears after the cancellation.
+possible_price_mismatch: No same-price sale exists, but the customer has purchased the product at another price.
+no_matching_sale_found: No same-customer product sale was found at the same or another price.
+
+IMPORTANT: These categories are diagnostic indicators, not proof of original invoice relationships.
+Future sales are never treated as valid cancellation matches.

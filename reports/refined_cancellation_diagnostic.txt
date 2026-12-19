@@ -1,0 +1,48 @@
+REFINED CANCELLATION REMAINING-QUANTITY DIAGNOSTIC
+======================================================================
+Original cancellation product lines: 8,506
+Lines with unmatched quantity: 1,421
+Total unmatched quantity: 21,270
+
+DIAGNOSTIC CLASSIFICATION
+----------------------------------------------------------------------
+                                    Cancellation_Lines  Unmatched_Quantity  Unmatched_Value
+Diagnostic_Category
+no_matching_sale_found                             692             15797.0         16006.66
+future_sale_only                                   361              1770.0          6052.66
+earlier_sale_different_price                       252              2372.0          4988.83
+earlier_sale_insufficient_quantity                  57               456.0           951.69
+possible_price_mismatch                             34               731.0           847.40
+earlier_sale_quantity_exhausted                     25               144.0           559.34
+
+CATEGORY DEFINITIONS
+----------------------------------------------------------------------
+earlier_sale_insufficient_quantity:
+Earlier same-price sales exist, but remaining available
+quantity is smaller than the cancellation quantity.
+
+earlier_sale_quantity_exhausted:
+Earlier same-price sales exist, but their available quantity
+has already been consumed by previous cancellations.
+
+future_sale_only:
+No earlier same-price sale exists, but a later same-price sale
+is present in the dataset.
+
+earlier_sale_different_price:
+An earlier sale of the same product exists at another price.
+
+possible_price_mismatch:
+A sale of the same product exists at another price, but not
+before the cancellation date.
+
+no_matching_sale_found:
+No sale of the same product for the customer was found.
+
+METHODOLOGICAL LIMITATION
+----------------------------------------------------------------------
+These categories are diagnostic indicators, not proof of
+original invoice relationships. Matching uses customer,
+product, price and chronology.
+Future sales are never used as valid cancellation matches.
+These results are not verified accounting records.

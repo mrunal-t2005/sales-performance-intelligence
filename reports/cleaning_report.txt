@@ -1,0 +1,39 @@
+
+DATASET ROW COUNTS
+------------------
+Original rows: 541,909
+Exact duplicate rows removed: 5,268
+Cleaned transaction rows: 536,641
+Sales candidate rows: 524,878
+Exception rows: 11,763
+
+TRANSACTION CATEGORY COUNTS
+---------------------------
+Transaction_Category
+positive_sale_candidate        524878
+cancellation                     9251
+return_or_negative_quantity      1336
+zero_price_transaction           1174
+negative_price_adjustment           2
+
+QUALITY FLAGS AFTER DEDUPLICATION
+---------------------------------
+Cancellation records: 9,251
+Negative quantity records: 10,587
+Zero price records: 2,510
+Negative price records: 2
+Missing CustomerID: 135,037
+Missing Description: 1,454
+
+SALES CANDIDATE SUMMARY
+-----------------------
+Rows: 524,878
+Total quantity: 5,572,420
+Positive-price sales value: 10,642,110.80
+
+VALIDATION CHECKS
+-----------------
+Null invoice dates: 0
+Null quantities: 0
+Null unit prices: 0
+Remaining exact duplicates: 0

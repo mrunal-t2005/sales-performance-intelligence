@@ -1,0 +1,86 @@
+
+TRANSACTION CATEGORY OVERLAP
+============================
+Cancellation invoice     9288
+Negative quantity       10624
+Negative price              2
+Zero price               2515
+Duplicate row           10147
+
+CANCELLATION AND QUANTITY ANALYSIS
+==================================
+Negative quantity      False  True
+Cancellation invoice
+False                 531285   1336
+True                       0   9288
+
+PRICE QUALITY ANALYSIS
+======================
+Negative prices: 2
+Zero prices: 2,515
+Negative quantity and positive price: 9,288
+Negative quantity and negative price: 0
+Negative quantity and zero price: 1,336
+
+DUPLICATE RECORD ANALYSIS
+=========================
+Rows involved in duplicates: 10,147
+Rows that would remain after keep='first': 536,641
+
+SAMPLE CANCELLATION RECORDS
+===========================
+InvoiceNo StockCode                       Description  Quantity         InvoiceDate  UnitPrice  CustomerID        Country
+  C536379         D                          Discount        -1 2010-12-01 09:41:00      27.50     14527.0 United Kingdom
+  C536383    35004C   SET OF 3 COLOURED  FLYING DUCKS        -1 2010-12-01 09:49:00       4.65     15311.0 United Kingdom
+  C536391     22556    PLASTERS IN TIN CIRCUS PARADE        -12 2010-12-01 10:24:00       1.65     17548.0 United Kingdom
+  C536391     21984  PACK OF 12 PINK PAISLEY TISSUES        -24 2010-12-01 10:24:00       0.29     17548.0 United Kingdom
+  C536391     21983  PACK OF 12 BLUE PAISLEY TISSUES        -24 2010-12-01 10:24:00       0.29     17548.0 United Kingdom
+  C536391     21980 PACK OF 12 RED RETROSPOT TISSUES        -24 2010-12-01 10:24:00       0.29     17548.0 United Kingdom
+  C536391     21484       CHICK GREY HOT WATER BOTTLE       -12 2010-12-01 10:24:00       3.45     17548.0 United Kingdom
+  C536391     22557  PLASTERS IN TIN VINTAGE PAISLEY        -12 2010-12-01 10:24:00       1.65     17548.0 United Kingdom
+  C536391     22553            PLASTERS IN TIN SKULLS       -24 2010-12-01 10:24:00       1.65     17548.0 United Kingdom
+  C536506     22960          JAM MAKING SET WITH JARS        -6 2010-12-01 12:38:00       4.25     17897.0 United Kingdom
+
+SAMPLE NEGATIVE PRICE RECORDS
+=============================
+InvoiceNo StockCode     Description  Quantity         InvoiceDate  UnitPrice  CustomerID        Country
+  A563186         B Adjust bad debt         1 2011-08-12 14:51:00  -11062.06         NaN United Kingdom
+  A563187         B Adjust bad debt         1 2011-08-12 14:52:00  -11062.06         NaN United Kingdom
+
+SAMPLE NEGATIVE QUANTITY RECORDS
+================================
+InvoiceNo StockCode                       Description  Quantity         InvoiceDate  UnitPrice  CustomerID        Country
+  C536379         D                          Discount        -1 2010-12-01 09:41:00      27.50     14527.0 United Kingdom
+  C536383    35004C   SET OF 3 COLOURED  FLYING DUCKS        -1 2010-12-01 09:49:00       4.65     15311.0 United Kingdom
+  C536391     22556    PLASTERS IN TIN CIRCUS PARADE        -12 2010-12-01 10:24:00       1.65     17548.0 United Kingdom
+  C536391     21984  PACK OF 12 PINK PAISLEY TISSUES        -24 2010-12-01 10:24:00       0.29     17548.0 United Kingdom
+  C536391     21983  PACK OF 12 BLUE PAISLEY TISSUES        -24 2010-12-01 10:24:00       0.29     17548.0 United Kingdom
+  C536391     21980 PACK OF 12 RED RETROSPOT TISSUES        -24 2010-12-01 10:24:00       0.29     17548.0 United Kingdom
+  C536391     21484       CHICK GREY HOT WATER BOTTLE       -12 2010-12-01 10:24:00       3.45     17548.0 United Kingdom
+  C536391     22557  PLASTERS IN TIN VINTAGE PAISLEY        -12 2010-12-01 10:24:00       1.65     17548.0 United Kingdom
+  C536391     22553            PLASTERS IN TIN SKULLS       -24 2010-12-01 10:24:00       1.65     17548.0 United Kingdom
+  C536506     22960          JAM MAKING SET WITH JARS        -6 2010-12-01 12:38:00       4.25     17897.0 United Kingdom
+
+SAMPLE DUPLICATE RECORDS
+========================
+InvoiceNo StockCode                       Description  Quantity         InvoiceDate  UnitPrice  CustomerID        Country
+   536409     22111      SCOTTIE DOG HOT WATER BOTTLE         1 2010-12-01 11:45:00       4.95     17908.0 United Kingdom
+   536409     22866     HAND WARMER SCOTTY DOG DESIGN         1 2010-12-01 11:45:00       2.10     17908.0 United Kingdom
+   536409     21866       UNION JACK FLAG LUGGAGE TAG         1 2010-12-01 11:45:00       1.25     17908.0 United Kingdom
+   536409     21866       UNION JACK FLAG LUGGAGE TAG         1 2010-12-01 11:45:00       1.25     17908.0 United Kingdom
+   536409     22900   SET 2 TEA TOWELS I LOVE LONDON          1 2010-12-01 11:45:00       2.95     17908.0 United Kingdom
+   536409     22866     HAND WARMER SCOTTY DOG DESIGN         1 2010-12-01 11:45:00       2.10     17908.0 United Kingdom
+   536409     22900   SET 2 TEA TOWELS I LOVE LONDON          1 2010-12-01 11:45:00       2.95     17908.0 United Kingdom
+   536409     22111      SCOTTIE DOG HOT WATER BOTTLE         1 2010-12-01 11:45:00       4.95     17908.0 United Kingdom
+   536412     22327 ROUND SNACK BOXES SET OF 4 SKULLS         1 2010-12-01 11:49:00       2.95     17920.0 United Kingdom
+   536412     22327 ROUND SNACK BOXES SET OF 4 SKULLS         1 2010-12-01 11:49:00       2.95     17920.0 United Kingdom
+   536412     22273              FELTCRAFT DOLL MOLLY         1 2010-12-01 11:49:00       2.95     17920.0 United Kingdom
+   536412     21448         12 DAISY PEGS IN WOOD BOX         2 2010-12-01 11:49:00       1.65     17920.0 United Kingdom
+   536412     22749 FELTCRAFT PRINCESS CHARLOTTE DOLL         1 2010-12-01 11:49:00       3.75     17920.0 United Kingdom
+   536412     22141    CHRISTMAS CRAFT TREE TOP ANGEL         1 2010-12-01 11:49:00       2.10     17920.0 United Kingdom
+   536412     21448         12 DAISY PEGS IN WOOD BOX         1 2010-12-01 11:49:00       1.65     17920.0 United Kingdom
+   536412     22273              FELTCRAFT DOLL MOLLY         1 2010-12-01 11:49:00       2.95     17920.0 United Kingdom
+   536412     22749 FELTCRAFT PRINCESS CHARLOTTE DOLL         1 2010-12-01 11:49:00       3.75     17920.0 United Kingdom
+   536412     22141    CHRISTMAS CRAFT TREE TOP ANGEL         1 2010-12-01 11:49:00       2.10     17920.0 United Kingdom
+   536412     22569       FELTCRAFT CUSHION BUTTERFLY         2 2010-12-01 11:49:00       3.75     17920.0 United Kingdom
+   536412     21448         12 DAISY PEGS IN WOOD BOX         1 2010-12-01 11:49:00       1.65     17920.0 United Kingdom

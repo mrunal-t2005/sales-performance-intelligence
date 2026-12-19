@@ -1,0 +1,43 @@
+TRANSACTION CLASSIFICATION REPORT
+=================================================================
+
+Total rows classified: 536,641
+
+ITEM CATEGORY SUMMARY
+-----------------------------------------------------------------
+                        Rows  Unique_Invoices  Quantity  Transaction_Value
+Item_Category
+product               533701            25296   5152432        9771318.163
+shipping_charge         2110             2107      8350         279462.120
+manual_adjustment        567              518      2925         -69031.640
+discount                  77               65     -1194          -5696.220
+sample                    62               19       -58          -3039.650
+financial_adjustment      37               36       -13          -7175.639
+gift_voucher              34               30       103            685.810
+platform_fee              34               34       -30        -221520.500
+commission                16               16       -16          -7933.430
+bad_debt_adjustment        3                3         3         -11062.060
+
+TRANSACTION STATUS SUMMARY
+-----------------------------------------------------------------
+                               Rows  Transaction_Value
+Transaction_Status
+positive_transaction         524878       1.064211e+07
+cancellation                   9251      -8.939797e+05
+return_or_negative_quantity    1336       0.000000e+00
+zero_price_transaction         1174       0.000000e+00
+negative_price_adjustment         2      -2.212412e+04
+
+MERCHANDISE SALES CANDIDATES
+-----------------------------------------------------------------
+Rows: 522,540
+Value: 10,247,219.32
+
+MERCHANDISE RETURN CANDIDATES
+-----------------------------------------------------------------
+Rows: 1,336
+Value: 0.00
+
+UNCLASSIFIED CODES REQUIRING REVIEW
+-----------------------------------------------------------------
+No unclassified codes found.

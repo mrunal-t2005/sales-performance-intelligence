@@ -1,0 +1,50 @@
+ANALYTICS-READY KPI DATASET REPORT
+============================================================
+
+SOURCE
+------------------------------------------------------------
+Input rows: 536,641
+Source columns: 21
+Date range: 2010-12-01 08:26:00 to 2011-12-09 12:50:00
+
+SALES FACT
+------------------------------------------------------------
+Sales transaction rows: 522,540
+Gross merchandise sales candidate: GBP 10,247,219.32
+Unique invoices: 19,773
+Unique known customers: 4,334
+Unique products: 3,908
+Countries: 38
+
+AGGREGATE DATASETS
+------------------------------------------------------------
+Monthly KPI rows: 13
+Country KPI rows: 38
+Product KPI rows: 3,908
+Customer KPI rows: 4,334
+Cancellation KPI rows: 3
+Non-merchandise summary rows: 18
+
+REVENUE RECONCILIATION
+------------------------------------------------------------
+Sales fact revenue: GBP 10,247,219.32
+Monthly revenue: GBP 10,247,219.32
+Country revenue: GBP 10,247,219.32
+Product revenue: GBP 10,247,219.32
+
+VALIDATION
+------------------------------------------------------------
+Sales fact revenue matches source: PASSED
+Monthly revenue reconciles: PASSED
+Country revenue reconciles: PASSED
+Product revenue reconciles: PASSED
+Sales fact contains only positive product transactions: PASSED
+
+IMPORTANT
+------------------------------------------------------------
+Gross merchandise sales is an analytical sales candidate.
+Cancellation exposure is maintained separately.
+The dataset does not represent audited accounting net revenue.
+
+Customer recency is calculated relative to the latest transaction
+date in the available dataset, not the current calendar date.

@@ -1,0 +1,275 @@
+
+TOP 25 STOCK CODES
+==================
+StockCode
+85123A    2301
+22423     2192
+85099B    2156
+47566     1720
+20725     1626
+84879     1489
+22720     1469
+22197     1468
+21212     1367
+22383     1328
+20727     1323
+22457     1272
+23203     1260
+POST      1256
+22386     1245
+22469     1232
+22960     1221
+21931     1211
+22086     1194
+22411     1192
+20728     1185
+22961     1177
+22382     1177
+23298     1175
+22666     1173
+
+SPECIAL OR NON-STANDARD DESCRIPTIONS
+====================================
+StockCode    Description  Quantity  UnitPrice
+     POST        POSTAGE         3      18.00
+        D       Discount        -1      27.50
+     POST        POSTAGE         1      15.00
+     POST        POSTAGE         1      18.00
+      DOT DOTCOM POSTAGE         1     569.77
+        M         Manual         1       1.25
+        M         Manual         1      18.95
+      DOT DOTCOM POSTAGE         1     607.49
+     POST        POSTAGE         2      40.00
+      DOT DOTCOM POSTAGE         1     254.43
+      DOT DOTCOM POSTAGE         1     121.06
+        M         Manual         1       2.55
+      DOT DOTCOM POSTAGE         1     498.47
+      DOT DOTCOM POSTAGE         1     887.52
+     POST        POSTAGE         2      18.00
+        M         Manual         2       0.85
+     POST        POSTAGE         1      28.00
+     POST        POSTAGE         2      28.00
+     POST        POSTAGE         9      18.00
+        M         Manual        12       0.42
+        M         Manual        36       0.85
+        M         Manual         1       0.42
+        M         Manual         1       0.85
+        D       Discount        -1      29.29
+        M         Manual         1       0.65
+     POST        POSTAGE         6      18.00
+        M         Manual         4       0.85
+     POST        POSTAGE         4      18.00
+        M         Manual         1       1.00
+      DOT DOTCOM POSTAGE         1     863.74
+      DOT DOTCOM POSTAGE         1     940.87
+        M         Manual        12       0.19
+        M         Manual         5       1.25
+        M         Manual         1      35.00
+     POST        POSTAGE        -1       4.41
+      DOT DOTCOM POSTAGE         1     950.99
+        M         Manual         2       5.95
+        M         Manual         1     924.59
+        S        SAMPLES        -1      12.95
+        S        SAMPLES        -1      52.00
+     POST        POSTAGE         5      18.00
+        D       Discount        -1     281.00
+AMAZONFEE     AMAZON FEE        -1       1.00
+        M         Manual        -1     631.31
+        M         Manual        -1     313.78
+AMAZONFEE     AMAZON FEE        -1   13541.33
+AMAZONFEE     AMAZON FEE         1   13541.33
+      DOT DOTCOM POSTAGE         1     836.14
+      DOT DOTCOM POSTAGE         1     229.74
+      DOT DOTCOM POSTAGE         1     448.00
+      DOT DOTCOM POSTAGE         1     593.15
+      DOT DOTCOM POSTAGE         1     607.96
+AMAZONFEE     AMAZON FEE        -1   13474.79
+AMAZONFEE     AMAZON FEE        -1    5519.25
+AMAZONFEE     AMAZON FEE        -1    6706.71
+      DOT DOTCOM POSTAGE         1     701.95
+     POST        POSTAGE         7      18.00
+        M         Manual        12       2.95
+     POST        POSTAGE         6      28.00
+      DOT DOTCOM POSTAGE         1     729.42
+        D       Discount        -1     267.12
+     POST        POSTAGE         8      18.00
+      DOT DOTCOM POSTAGE         1     885.94
+        M         Manual        -4       0.50
+        M         Manual         1      15.00
+      DOT DOTCOM POSTAGE         1     547.32
+      DOT DOTCOM POSTAGE         1     620.68
+      DOT DOTCOM POSTAGE         1     822.94
+      DOT DOTCOM POSTAGE         1      85.79
+     POST        POSTAGE        21      18.00
+      DOT DOTCOM POSTAGE         1     847.42
+        M         Manual        -1     133.08
+      DOT DOTCOM POSTAGE         1     907.47
+      DOT DOTCOM POSTAGE         1     641.86
+     POST        POSTAGE         5      28.00
+      DOT DOTCOM POSTAGE         1     584.59
+        M         Manual        -1     316.30
+        M         Manual        -1    1130.90
+        M         Manual         2       0.21
+        M         Manual        -1       4.25
+        M         Manual         4       0.21
+        M         Manual         1      20.00
+        M         Manual         1       5.00
+      DOT DOTCOM POSTAGE         1     113.45
+      DOT DOTCOM POSTAGE         1     198.17
+      DOT DOTCOM POSTAGE         1     340.72
+      DOT DOTCOM POSTAGE         1     146.85
+        D       Discount        -1       5.76
+        D       Discount        -1      42.50
+        D       Discount        -1      26.93
+        M         Manual        48       0.32
+        M         Manual         1       1.45
+     POST        POSTAGE        -1      12.34
+     POST        POSTAGE        -1       3.50
+        M         Manual         2       3.00
+     POST        POSTAGE         6      40.00
+     POST        POSTAGE         3      40.00
+     POST        POSTAGE         3      28.00
+     POST        POSTAGE         2      15.00
+     POST        POSTAGE        11      18.00
+
+SPECIAL DESCRIPTION SUMMARY
+===========================
+                                     Transaction_Rows  Unique_Invoices  Total_Quantity  Total_Value
+Description
+POSTAGE                                          1252             1250            3003     66230.64
+DOTCOM POSTAGE                                    709              709             707    206245.48
+Manual                                            567              518            2925    -69031.64
+SET OF TEA COFFEE SUGAR TINS PANTRY               506              505            4683     22943.87
+SET 3 RETROSPOT TEA,COFFEE,SUGAR                  444              440            2112     11304.31
+CERAMIC STRAWBERRY CAKE MONEY BANK                404              401            4131      5642.27
+CERAMIC HEART FAIRY CAKE MONEY BANK               360              356            2338      4685.29
+PIGGY BANK RETROSPOT                              353              353            2707      6974.98
+LONDON BUS COFFEE MUG                             322              320            4318     10107.00
+CERAMIC CHERRY CAKE MONEY BANK                    281              281            2206      2973.92
+QUEENS GUARD COFFEE MUG                           279              277            2415      5811.64
+COFFEE MUG APPLES DESIGN                          272              271            2742      6167.10
+COFFEE MUG CAT + BIRD DESIGN                      266              266            2184      4921.43
+COFFEE MUG PEARS  DESIGN                          216              215            2317      5103.69
+COFFEE MUG DOG + BALL DESIGN                      202              202            1516      3376.06
+RETRO COFFEE MUGS ASSORTED                        167              164            2544      3811.21
+CERAMIC PIRATE CHEST MONEY BANK                   146              146             849      1316.35
+CARRIAGE                                          143              143             140      6986.00
+POLKADOT COFFEE CUP & SAUCER PINK                 113              112            1514      1443.33
+Next Day Carriage                                  80               80              78      1185.00
+Discount                                           77               65           -1194     -5696.22
+ENAMEL PINK COFFEE CONTAINER                       76               75             633       640.09
+BLUE POLKADOT COFFEE MUG                           75               74            1943       826.32
+BAKING MOULD TOFFEE CUP CHOCOLATE                  73               73             758      1722.78
+WHITE TEA,COFFEE,SUGAR JARS                        72               72             584      1047.96
+RED POLKADOT COFFEE  MUG                           63               63            1532       729.60
+FRENCH CARRIAGE LANTERN                            63               62             129       872.15
+COFFEE SCENT PILLAR CANDLE                         62               61             324       335.79
+COFFEE MUG BLUE PAISLEY DESIGN                     61               61             761      1352.88
+BLACK TEA,COFFEE,SUGAR JARS                        53               53             413       700.95
+
+TOP 20 POSITIVE LINE VALUES
+===========================
+InvoiceNo StockCode                         Description  Quantity  UnitPrice  Line_Amount        Country
+   581483     23843         PAPER CRAFT , LITTLE BIRDIE     80995       2.08    168469.60 United Kingdom
+   541431     23166      MEDIUM CERAMIC TOP STORAGE JAR     74215       1.04     77183.60 United Kingdom
+   556444     22502      PICNIC BASKET WICKER 60 PIECES        60     649.50     38970.00 United Kingdom
+   537632 AMAZONFEE                          AMAZON FEE         1   13541.33     13541.33 United Kingdom
+  A563185         B                     Adjust bad debt         1   11062.06     11062.06 United Kingdom
+   551697      POST                             POSTAGE         1    8142.75      8142.75 United Kingdom
+   567423     23243 SET OF TEA COFFEE SUGAR TINS PANTRY      1412       5.06      7144.72 United Kingdom
+   540815     21108  FAIRY CAKE FLANNEL ASSORTED COLOUR      3114       2.10      6539.40 United Kingdom
+   550461     21108  FAIRY CAKE FLANNEL ASSORTED COLOUR      3114       2.10      6539.40 United Kingdom
+   573003     23084                  RABBIT NIGHT LIGHT      2400       2.08      4992.00    Netherlands
+   540815    85123A  WHITE HANGING HEART T-LIGHT HOLDER      1930       2.55      4921.50 United Kingdom
+   576365     22086      PAPER CHAIN KIT 50'S CHRISTMAS       688       6.95      4781.60 United Kingdom
+   550461    85123A  WHITE HANGING HEART T-LIGHT HOLDER      1930       2.40      4632.00 United Kingdom
+   540818     48185                  DOORMAT FAIRY CAKE       670       6.75      4522.50 United Kingdom
+   562955       DOT                      DOTCOM POSTAGE         1    4505.17      4505.17 United Kingdom
+   558526     23173                REGENCY TEAPOT ROSES       540       8.15      4401.00 United Kingdom
+   560373         M                              Manual         1    4287.63      4287.63 United Kingdom
+   550461     48185                  DOORMAT FAIRY CAKE       670       6.35      4254.50 United Kingdom
+   562439     84879       ASSORTED COLOUR BIRD ORNAMENT      2880       1.45      4176.00 United Kingdom
+   573077         M                              Manual         1    4161.06      4161.06         France
+
+INVOICE VALUE SUMMARY
+=====================
+count     19960.000000
+mean        533.171884
+std        1780.412288
+min           0.380000
+25%         151.695000
+50%         303.300000
+75%         493.462500
+max      168469.600000
+
+MISSING DESCRIPTION STOCK CODES
+===============================
+StockCode
+35965     10
+23084     10
+22084      9
+22451      6
+21784      5
+22501      5
+22866      5
+23348      5
+21067      5
+21033      5
+22139      4
+84534B     4
+22034      4
+22114      4
+21429      4
+20966      4
+22444      4
+71477      4
+21667      4
+POST       4
+22837      4
+82583      4
+22988      4
+79321      4
+85049D     4
+20713      4
+22720      4
+20975      4
+79164      4
+22502      4
+
+EXTREME POSITIVE QUANTITIES
+===========================
+InvoiceNo StockCode                         Description  Quantity  UnitPrice  Line_Amount
+   581483     23843         PAPER CRAFT , LITTLE BIRDIE     80995       2.08    168469.60
+   541431     23166      MEDIUM CERAMIC TOP STORAGE JAR     74215       1.04     77183.60
+   573008     84077   WORLD WAR 2 GLIDERS ASSTD DESIGNS      4800       0.21      1008.00
+   554868     22197                SMALL POPCORN HOLDER      4300       0.72      3096.00
+   544612     22053               EMPIRE DESIGN ROSETTE      3906       0.82      3202.92
+   560599     18007 ESSENTIAL BALM 3.5g TIN IN ENVELOPE      3186       0.06       191.16
+   540815     21108  FAIRY CAKE FLANNEL ASSORTED COLOUR      3114       2.10      6539.40
+   550461     21108  FAIRY CAKE FLANNEL ASSORTED COLOUR      3114       2.10      6539.40
+   573995     16014         SMALL CHINESE STYLE SCISSOR      3000       0.32       960.00
+   536830     84077   WORLD WAR 2 GLIDERS ASSTD DESIGNS      2880       0.18       518.40
+   562439     84879       ASSORTED COLOUR BIRD ORNAMENT      2880       1.45      4176.00
+   554272     21977  PACK OF 60 PINK PAISLEY CAKE CASES      2700       0.42      1134.00
+   543057     84077   WORLD WAR 2 GLIDERS ASSTD DESIGNS      2592       0.21       544.32
+   539101     22693  GROW A FLYTRAP OR SUNFLOWER IN TIN      2400       0.94      2256.00
+   543669     22693  GROW A FLYTRAP OR SUNFLOWER IN TIN      2400       0.94      2256.00
+
+EXTREME POSITIVE UNIT PRICES
+============================
+InvoiceNo StockCode     Description  Quantity  UnitPrice  Line_Amount
+   537632 AMAZONFEE      AMAZON FEE         1   13541.33     13541.33
+  A563185         B Adjust bad debt         1   11062.06     11062.06
+   551697      POST         POSTAGE         1    8142.75      8142.75
+   562955       DOT  DOTCOM POSTAGE         1    4505.17      4505.17
+   560373         M          Manual         1    4287.63      4287.63
+   573077         M          Manual         1    4161.06      4161.06
+   573080         M          Manual         1    4161.06      4161.06
+   571751         M          Manual         1    3949.32      3949.32
+   569382         M          Manual         1    3155.95      3155.95
+   567353         M          Manual         1    2653.95      2653.95
+   546558         M          Manual         1    2583.76      2583.76
+   562946         M          Manual         1    2500.00      2500.00
+   548813         M          Manual         1    2382.92      2382.92
+   578149       DOT  DOTCOM POSTAGE         1    2275.54      2275.54
+   580610       DOT  DOTCOM POSTAGE         1    2196.67      2196.67

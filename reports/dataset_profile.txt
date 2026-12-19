@@ -1,0 +1,118 @@
+
+DATASET OVERVIEW
+----------------
+Rows: 541,909
+Columns: 8
+
+COLUMN DATA TYPES
+-----------------
+InvoiceNo              object
+StockCode              object
+Description            object
+Quantity                int64
+InvoiceDate    datetime64[us]
+UnitPrice             float64
+CustomerID            float64
+Country                   str
+
+MISSING VALUES
+--------------
+InvoiceNo           0
+StockCode           0
+Description      1454
+Quantity            0
+InvoiceDate         0
+UnitPrice           0
+CustomerID     135080
+Country             0
+
+MISSING VALUE PERCENTAGES
+-------------------------
+InvoiceNo        0.0%
+StockCode        0.0%
+Description     0.27%
+Quantity         0.0%
+InvoiceDate      0.0%
+UnitPrice        0.0%
+CustomerID     24.93%
+Country          0.0%
+
+DUPLICATE ROWS
+--------------
+Exact duplicate rows: 5,268
+
+QUANTITY SUMMARY
+----------------
+count    541909.000000
+mean          9.552250
+std         218.081158
+min      -80995.000000
+25%           1.000000
+50%           3.000000
+75%          10.000000
+max       80995.000000
+
+UNIT PRICE SUMMARY
+------------------
+count    541909.000000
+mean          4.611114
+std          96.759853
+min      -11062.060000
+25%           1.250000
+50%           2.080000
+75%           4.130000
+max       38970.000000
+
+NEGATIVE QUANTITIES
+-------------------
+Rows: 10,624
+
+ZERO QUANTITIES
+---------------
+Rows: 0
+
+NON-POSITIVE UNIT PRICES
+------------------------
+Rows: 2,517
+
+CANCELLATION INVOICES
+---------------------
+Rows with invoice numbers starting with C: 9,288
+
+INVALID INVOICE DATES
+---------------------
+Rows: 0
+
+DATE RANGE
+----------
+Start: 2010-12-01 08:26:00
+End: 2011-12-09 12:50:00
+
+COUNTRY DISTRIBUTION — TOP 15
+-----------------------------
+Country
+United Kingdom     495478
+Germany              9495
+France               8557
+EIRE                 8196
+Spain                2533
+Netherlands          2371
+Belgium              2069
+Switzerland          2002
+Portugal             1519
+Australia            1259
+Norway               1086
+Italy                 803
+Channel Islands       758
+Finland               695
+Cyprus                622
+
+CUSTOMER COVERAGE
+-----------------
+Unique non-null customers: 4,372
+Rows without CustomerID: 135,080
+
+PRODUCT COVERAGE
+----------------
+Unique stock codes: 4,070
+Rows without Description: 1,454
